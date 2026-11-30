@@ -25,4 +25,11 @@ Components, devices, signals, logs and runtime requirement monitors in one view,
 - icon: link
 - video: gifs/connect.gif
 - panel: flexconnect — explore
-Explore OPC UA servers, TwinCAT controllers, ROS 2 robots and PLC I/O, watch values live and hand what you need to the model. Strictly read-only towards the machine.
+Explore OPC UA servers, TwinCAT controllers, ROS 2 robots and PLC I/O, watch and log values live, and hand what you need to the model. Strictly read-only towards the machine.
+
+## Capture on the machine, datasets for ML
+- enabled: true
+- icon: download
+- video: gifs/capture.gif
+- panel: flexconnect — capture
+Record a machine's signals on the device next to it, or on your own computer, read-only. Find the moments that matter on a timeline, and turn a capture window into a dataset release for flexML, the learning app — or replay it in tests and simulations.
